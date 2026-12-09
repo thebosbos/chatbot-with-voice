@@ -59,6 +59,12 @@ Everything runs on your own machine: local embeddings, local reranker, local LLM
 
 ## Architecture
 
+### Module diagram
+
+![Architecture diagram](docs/architecture.png)
+
+### Simplified view
+
 ```
 ┌──────────────────┐   HTTP / SSE    ┌──────────────────────────────────────────┐
 │  interface/      │ ──────────────► │  api.py  (FastAPI)                        │
