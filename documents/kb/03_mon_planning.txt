@@ -1,0 +1,600 @@
+TYPE: navigation
+ID: planning_open
+TITLE: Ouvrir Mon Planning
+
+TRIGGERS:
+- mon planning
+- voir mon planning
+- planning personnel
+- horaires travail
+- ou voir mes horaires
+
+ACTION: 
+Collaborateur/MonPlanning
+
+
+PATH:
+Collaboration (menu top) > Mon Planning
+
+ANSWER:
+Le bouton Mon Planning ouvre la page Consultation du planning contenant plusieurs vues de consultation des horaires et plannings.
+TYPE: page
+ID: planning_consultation_page
+TITLE: Consultation du planning
+
+TRIGGERS:
+- consultation du planning
+- page planning
+- planning scmtools
+
+PATH:
+Collaboration (menu top) > Mon Planning
+
+ANSWER:
+Cette page permet de consulter le planning personnel ainsi que certaines vues collectives.
+TYPE: navigation
+ID: planning_calendar_tab
+TITLE: Vue Calendrier
+
+TRIGGERS:
+- calendrier planning
+- planning mois
+- vue calendrier
+
+PATH:
+Collaboration (menu top) > Mon Planning > Calendrier
+
+ANSWER:
+La vue Calendrier affiche le planning mensuel avec horaires, jours OFF, repos hebdomadaire, télétravail et autres journées planifiées.
+TYPE: concept
+ID: planning_calendar_content
+TITLE: Informations visibles en vue Calendrier
+
+TRIGGERS:
+- que montre calendrier planning
+- contenu calendrier planning
+
+PATH:
+Collaboration (menu top) > Mon Planning > Calendrier
+
+VALUES:
+- Horaire journalier
+- Nombre d'heures
+- Télétravail
+- Journée OFF
+- Repos hebdomadaire
+- Statut absence
+
+ANSWER:
+Chaque journée affiche les horaires ou statuts correspondants selon le planning du collaborateur.
+TYPE: procedure
+ID: planning_click_day_absence
+TITLE: Faire une demande depuis le calendrier
+
+TRIGGERS:
+- cliquer jour planning
+- demander absence depuis planning
+- absence calendrier
+- poser conge depuis planning
+
+PATH:
+Collaboration (menu top) > Mon Planning > Calendrier > Jour souhaité
+
+ANSWER:
+Cliquer sur une journée du calendrier ouvre la fenêtre Passer une demande.
+TYPE: procedure
+ID: planning_multi_day_selection
+TITLE: Faire une demande sur plusieurs jours depuis le calendrier
+
+TRIGGERS:
+- plusieurs jours planning
+- multi selection planning
+- demander conge plusieurs jours
+- selectionner plusieurs dates
+
+PATH:
+Collaboration (menu top) > Mon Planning > Calendrier > Sélection de plusieurs jours
+
+ANSWER:
+Il est possible de sélectionner plusieurs jours dans le calendrier pour ouvrir une demande couvrant plusieurs dates.
+TYPE: page
+ID: planning_request_popup
+TITLE: Fenêtre Passer une demande
+
+TRIGGERS:
+- passer une demande
+- popup demande absence
+- fenetre demande conge
+
+PATH:
+Collaboration (menu top) > Mon Planning > Calendrier > Jour souhaité > Passer une demande
+
+ANSWER:
+Cette fenêtre permet de saisir une demande d’absence ou d’action planifiée à partir du calendrier.
+TYPE: concept
+ID: planning_request_fields
+TITLE: Champs de la fenêtre Passer une demande
+
+TRIGGERS:
+- champs demande absence
+- formulaire conge planning
+- que contient passer une demande
+
+PATH:
+Collaboration (menu top) > Mon Planning > Calendrier > Jour souhaité > Passer une demande
+
+VALUES:
+- Type
+- Date début
+- Date fin
+- Nombre (Jours)
+- Shift
+- Commentaires
+
+ANSWER:
+La fenêtre Passer une demande contient les champs nécessaires pour créer une demande depuis le planning.
+TYPE: concept
+ID: planning_request_types
+TITLE: Types disponibles dans Passer une demande
+
+TRIGGERS:
+- types absence planning
+- liste type demande
+- type conge planning
+
+PATH:
+Collaboration (menu top) > Mon Planning > Calendrier > Jour souhaité > Passer une demande > Type
+
+VALUES:
+- Congé Payé
+- Télétravail
+- Congé exceptionnel
+- Congé sans solde
+- Déplacement
+- Formation
+- Jour férié
+- Repos compensateur
+
+ANSWER:
+Le champ Type permet de choisir la nature de la demande à créer.
+TYPE: concept
+ID: planning_request_shift_values
+TITLE: Valeurs du champ Shift
+
+TRIGGERS:
+- shift demande absence
+- journee entiere debut shift fin shift
+- options shift
+
+PATH:
+Collaboration (menu top) > Mon Planning > Calendrier > Jour souhaité > Passer une demande > Shift
+
+VALUES:
+- Journée Entière
+- Début shift
+- Fin shift
+
+ANSWER:
+Le champ Shift permet de définir si la demande couvre toute la journée, la matinée ou l’après-midi.
+TYPE: glossary
+ID: shift_full_day
+TITLE: Journée Entière
+
+TRIGGERS:
+- journee entiere
+- full day shift
+
+PATH:
+Collaboration (menu top) > Mon Planning > Calendrier > Jour souhaité > Passer une demande > Shift > Journée Entière
+
+ANSWER:
+Journée Entière signifie que la demande couvre toute la journée.
+TYPE: glossary
+ID: shift_start_shift
+TITLE: Début shift
+
+TRIGGERS:
+- debut shift
+- matin
+- demi journee matin
+
+PATH:
+Collaboration (menu top) > Mon Planning > Calendrier > Jour souhaité > Passer une demande > Shift > Début shift
+
+ANSWER:
+Début shift correspond à la première partie de la journée, généralement le matin.
+TYPE: glossary
+ID: shift_end_shift
+TITLE: Fin shift
+
+TRIGGERS:
+- fin shift
+- apres midi
+- demi journee apres midi
+
+PATH:
+Collaboration (menu top) > Mon Planning > Calendrier > Jour souhaité > Passer une demande > Shift > Fin shift
+
+ANSWER:
+Fin shift correspond à la seconde partie de la journée, généralement l’après-midi.
+TYPE: action
+ID: planning_request_save
+TITLE: Enregistrer une demande
+
+TRIGGERS:
+- enregistrer demande conge
+- valider demande planning
+
+PATH:
+Collaboration (menu top) > Mon Planning > Calendrier > Jour souhaité > Passer une demande > Enregistrer
+
+ANSWER:
+Le bouton Enregistrer valide la création de la demande saisie.
+TYPE: action
+ID: planning_request_close
+TITLE: Fermer la fenêtre Passer une demande
+
+TRIGGERS:
+- fermer popup demande
+- annuler demande planning
+- bouton fermer demande
+
+PATH:
+Collaboration (menu top) > Mon Planning > Calendrier > Jour souhaité > Passer une demande > Fermer
+
+ANSWER:
+Le bouton Fermer ferme la fenêtre de demande sans validation.
+TYPE: navigation
+ID: planning_stats_tab
+TITLE: Vue Statistique planning
+
+TRIGGERS:
+- statistique planning
+- vue statistique planning
+- statistiques horaires
+
+PATH:
+Collaboration (menu top) > Mon Planning > Statistique planning
+
+ANSWER:
+La vue Statistique planning présente les jours travaillés, horaires et statistiques des collaborateurs du département.
+TYPE: concept
+ID: planning_stats_content
+TITLE: Contenu Statistique planning
+
+TRIGGERS:
+- contenu statistique planning
+- que montre statistique planning
+
+PATH:
+Collaboration (menu top) > Mon Planning > Statistique planning
+
+VALUES:
+- Nom et prénom
+- Répartition horaires
+- Journée OFF
+- Nombre de jours
+- Collaborateurs département
+
+ANSWER:
+Cette vue synthétise les horaires et répartitions par collaborateur.
+TYPE: concept
+ID: planning_stats_numbers_meaning
+TITLE: Signification des chiffres statistiques
+
+TRIGGERS:
+- chiffres statistique planning
+- 8 20 22 planning
+- nombre statistique
+
+PATH:
+Collaboration (menu top) > Mon Planning > Statistique planning
+
+ANSWER:
+Les chiffres affichés correspondent généralement au nombre de jours par type d’horaire ou répartition.
+TYPE: navigation
+ID: planning_weeks_tab
+TITLE: Vue Semaines
+
+TRIGGERS:
+- semaines planning
+- planning semaine
+- vue semaine
+
+PATH:
+Collaboration (menu top) > Mon Planning > Semaines
+
+ANSWER:
+La vue Semaines affiche le planning personnel en format hebdomadaire jour par jour.
+TYPE: concept
+ID: planning_weeks_content
+TITLE: Contenu vue Semaines
+
+TRIGGERS:
+- que montre semaines planning
+- contenu planning semaine
+
+PATH:
+Collaboration (menu top) > Mon Planning > Semaines
+
+VALUES:
+- Date
+- Jour
+- Horaire
+- Nombre d'heures
+- Journée OFF
+
+ANSWER:
+Chaque journée de la semaine est affichée séparément avec son horaire.
+TYPE: navigation
+ID: planning_team_tab
+TITLE: Vue Équipe
+
+TRIGGERS:
+- equipe planning
+- planning equipe
+- horaires equipe
+
+PATH:
+Collaboration (menu top) > Mon Planning > Équipe
+
+ANSWER:
+La vue Équipe affiche vos horaires ainsi que les horaires de travail des membres de la même équipe.
+TYPE: concept
+ID: planning_team_content
+TITLE: Contenu vue Équipe
+
+TRIGGERS:
+- que contient equipe planning
+- horaires collaborateurs equipe
+
+PATH:
+Collaboration (menu top) > Mon Planning > Équipe
+
+VALUES:
+- Liste collaborateurs
+- Dates
+- Horaires
+- OFF
+- RH
+- Codes planning
+
+ANSWER:
+Cette vue permet de comparer rapidement les horaires de l’équipe.
+TYPE: concept
+ID: planning_team_scope
+TITLE: Portée de la vue Équipe
+
+TRIGGERS:
+- qui voit on dans equipe
+- equipe planning qui apparait
+- collaborateurs vue equipe
+
+PATH:
+Collaboration (menu top) > Mon Planning > Équipe
+
+ANSWER:
+La vue Équipe affiche principalement les collaborateurs de la même équipe.
+TYPE: navigation
+ID: planning_client_tab
+TITLE: Vue Client
+
+TRIGGERS:
+- client planning
+- planning client
+- vue client
+
+PATH:
+Collaboration (menu top) > Mon Planning > Client
+
+ANSWER:
+La vue Client affiche une structure de planning proche de la vue Équipe, organisée côté client.
+TYPE: action
+ID: planning_period_navigation
+TITLE: Changer la période du planning
+
+TRIGGERS:
+- changer mois planning
+- fleche planning
+- mois precedent
+- mois suivant
+
+PATH:
+Collaboration (menu top) > Mon Planning > Flèches navigation période
+
+ANSWER:
+Les flèches permettent de naviguer entre les périodes du planning.
+TYPE: action
+ID: planning_today_button
+TITLE: Bouton Aujourd'hui
+
+TRIGGERS:
+- aujourd hui planning
+- revenir date actuelle
+- bouton aujourd hui
+
+PATH:
+Collaboration (menu top) > Mon Planning > Calendrier > Bouton Aujourd'hui
+
+ANSWER:
+Le bouton Aujourd'hui repositionne la vue sur la période actuelle.
+TYPE: rule
+ID: planning_future_limit
+TITLE: Limite des mois futurs
+
+TRIGGERS:
+- mois futur planning
+- prochain mois indisponible
+- pourquoi je vois pas mois suivant
+
+PATH:
+Collaboration (menu top) > Mon Planning
+
+ANSWER:
+L’accès aux mois futurs dépend du planning déjà publié et peut être limité selon le planning disponible.
+TYPE: rule
+ID: planning_read_only
+TITLE: Planning en lecture seule
+
+TRIGGERS:
+- modifier mon planning
+- changer mes horaires
+- puis je modifier planning
+
+PATH:
+Collaboration (menu top) > Mon Planning
+
+ANSWER:
+Le collaborateur consulte généralement son planning mais ne le modifie pas directement.
+TYPE: concept
+ID: planning_schedule_variation
+TITLE: Variation des horaires
+
+TRIGGERS:
+- horaires changent
+- planning variable
+- shifts variables
+
+PATH:
+Collaboration (menu top) > Mon Planning
+
+ANSWER:
+Les horaires peuvent varier selon le collaborateur, l’organisation et les décisions managériales.
+TYPE: concept
+ID: planning_personalized
+TITLE: Planning personnalisé par collaborateur
+
+TRIGGERS:
+- planning different collaborateur
+- mon planning personnel
+- planning individuel
+
+PATH:
+Collaboration (menu top) > Mon Planning
+
+ANSWER:
+Le planning affiché dépend du collaborateur connecté et peut différer d’un autre collaborateur.
+TYPE: concept
+ID: planning_colors_dynamic
+TITLE: Couleurs du planning
+
+TRIGGERS:
+- couleur planning
+- signification couleurs
+- planning vert violet gris
+
+PATH:
+Collaboration (menu top) > Mon Planning > Calendrier
+
+ANSWER:
+Les couleurs du planning servent à distinguer visuellement les types de journées ou horaires affichés.
+TYPE: workflow
+ID: planning_change_notifications
+TITLE: Notifications liées au planning
+
+TRIGGERS:
+- notification planning
+- changement horaire notification
+- planning modifie alerte
+
+PATH:
+Collaboration (menu top) > Mon Planning + Haut droite > Notifications
+
+ANSWER:
+Les changements ou publications du planning peuvent générer des notifications selon le fonctionnement interne.
+TYPE: glossary
+ID: planning_code_off
+TITLE: Code OFF
+
+TRIGGERS:
+- off planning
+- journee off
+
+PATH:
+Collaboration (menu top) > Mon Planning
+
+ANSWER:
+OFF indique généralement une journée non travaillée.
+TYPE: glossary
+ID: planning_code_rh
+TITLE: Code RH
+
+TRIGGERS:
+- rh planning
+- repos hebdomadaire
+
+PATH:
+Collaboration (menu top) > Mon Planning
+
+ANSWER:
+RH correspond généralement au repos hebdomadaire.
+TYPE: faq
+ID: faq_where_my_hours
+TITLE: Où voir mes horaires
+
+TRIGGERS:
+- ou voir mes horaires
+- mes heures travail
+- je travaille quand
+
+PATH:
+Collaboration (menu top) > Mon Planning
+
+ANSWER:
+Ouvrez Mon Planning pour consulter vos horaires de travail.
+TYPE: faq
+ID: faq_team_hours
+TITLE: Voir les horaires de l'équipe
+
+TRIGGERS:
+- horaires equipe
+- voir planning collegues
+- equipe travaille quand
+
+PATH:
+Collaboration (menu top) > Mon Planning > Équipe
+
+ANSWER:
+Utilisez la vue Équipe pour consulter les horaires des collaborateurs.
+TYPE: faq
+ID: faq_week_view
+TITLE: Voir mon planning semaine
+
+TRIGGERS:
+- planning semaine
+- horaires semaine
+
+PATH:
+Collaboration (menu top) > Mon Planning > Semaines
+
+ANSWER:
+Utilisez la vue Semaines pour afficher votre planning hebdomadaire.
+TYPE: faq
+ID: where_remote_days
+TITLE: Où voir mes jours de télétravail
+
+TRIGGERS:
+- ou sont mes jours teletravail
+- voir teletravail
+- quels jours tt
+- jours remote
+
+PATH:
+Collaboration (menu top) > Mon Planning > Calendrier
+
+ANSWER:
+Ouvrez la vue Calendrier de Mon Planning puis consultez les journées marquées dans votre planning personnel.
+TYPE: faq
+ID: faq_request_leave_from_planning
+TITLE: Comment demander un congé depuis le planning
+
+TRIGGERS:
+- demander conge depuis planning
+- poser absence depuis calendrier
+- faire demande depuis mon planning
+
+PATH:
+Collaboration (menu top) > Mon Planning > Calendrier > Jour souhaité > Passer une demande
+
+ANSWER:
+Cliquez sur la journée souhaitée, complétez la fenêtre Passer une demande puis enregistre

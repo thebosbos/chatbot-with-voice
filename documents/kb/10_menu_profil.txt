@@ -1,0 +1,178 @@
+TYPE: navigation
+ID: profile_menu_open
+TITLE: Ouvrir menu profil utilisateur
+
+TRIGGERS:
+- ma photo
+- menu profil
+- menu utilisateur
+- photo en haut droite
+- compte utilisateur
+
+PATH:
+Page actuelle > Icône photo profil (top right)
+
+ANSWER:
+Cliquer sur la photo de profil en haut à droite ouvre le menu utilisateur avec les options Informations, Mode opératoire et Déconnexion.
+TYPE: page
+ID: profile_menu_options
+TITLE: Options du menu profil
+
+TRIGGERS:
+- options profil
+- menu photo contient quoi
+- menu utilisateur options
+
+PATH:
+Page actuelle > Icône photo profil (top right)
+
+VALUES:
+- Informations
+- Mode opératoire
+- Déconnexion
+
+ANSWER:
+Le menu utilisateur donne accès aux informations du compte, au guide d’utilisation et à la déconnexion.
+TYPE: navigation
+ID: profile_information_redirect
+TITLE: Ouvrir Informations depuis photo profil
+
+TRIGGERS:
+- information profil photo
+- ouvrir informations compte
+- page informations profil
+
+PATH:
+Page actuelle > Icône photo profil (top right) > Informations
+
+ANSWER:
+L’option Informations redirige vers la page de consultation du profil et des éléments de paie. C’est la même page accessible depuis le bouton Paramètre en bas à gauche.
+TYPE: relation
+ID: profile_information_same_settings
+TITLE: Informations = page Paramètre
+
+TRIGGERS:
+- information meme page parametre
+- difference information parametre
+- page profil ou parametre
+
+PATH:
+Photo profil > Informations
+
+ANSWER:
+La page Informations et la page Paramètre sont identiques. Elles ouvrent le même espace de consultation.
+TYPE: navigation
+ID: mode_operatoire_open
+TITLE: Ouvrir Mode opératoire
+
+TRIGGERS:
+- mode operatoire
+- guide scmtools
+- manuel plateforme
+- tutoriel scmtools
+
+PATH:
+Page actuelle > Icône photo profil (top right) > Mode opératoire
+
+ANSWER:
+Cette option ouvre le guide PDF officiel de la plateforme SCMTools.
+TYPE: page
+ID: mode_operatoire_content
+TITLE: Contenu du Mode opératoire
+
+TRIGGERS:
+- contenu mode operatoire
+- guide contient quoi
+- tutoriel pdf scmtools
+
+PATH:
+Page actuelle > Icône photo profil (top right) > Mode opératoire
+
+ANSWER:
+Le document PDF contient les procédures d’utilisation de la plateforme, comme la connexion, mot de passe oublié, planning, notifications, absences, fiches de paie et autres opérations collaborateur.
+TYPE: feature
+ID: mode_operatoire_navigation
+TITLE: Navigation dans le PDF
+
+TRIGGERS:
+- naviguer pdf guide
+- zoom pdf
+- imprimer guide
+
+PATH:
+Page actuelle > Icône photo profil (top right) > Mode opératoire
+
+ANSWER:
+Le lecteur PDF permet généralement la navigation entre pages, zoom, téléchargement et impression du document.
+TYPE: navigation
+ID: logout_open
+TITLE: Déconnexion utilisateur
+
+TRIGGERS:
+- deconnexion
+- se deconnecter
+- logout
+- quitter session
+
+PATH:
+Page actuelle > Icône photo profil (top right) > Déconnexion
+
+ANSWER:
+L’option Déconnexion ferme la session utilisateur et redirige vers la page de connexion.
+TYPE: security
+ID: logout_effect
+TITLE: Effet de la déconnexion
+
+TRIGGERS:
+- apres deconnexion
+- que se passe deconnexion
+- session fermee
+
+PATH:
+Page actuelle > Icône photo profil (top right) > Déconnexion
+
+ANSWER:
+Après déconnexion, l’accès aux pages internes nécessite une nouvelle authentification.
+TYPE: navigation
+ID: home_button_open
+TITLE: Bouton Home bas gauche
+
+TRIGGERS:
+- bouton home
+- accueil bas gauche
+- maison bas gauche
+- home low left
+
+PATH:
+Menu latéral gauche > Icône Home (bas gauche)
+
+ANSWER:
+Le bouton Home recharge la page d’accueil principale de SCMTools et ramène vers l’écran d’accueil collaborateur.
+TYPE: faq
+ID: faq_where_manual
+TITLE: Où trouver le guide utilisateur
+
+TRIGGERS:
+- ou trouver guide scmtools
+- manuel utilisation plateforme
+- tutoriel utilisateur
+
+PATH:
+Icône photo profil (top right) > Mode opératoire
+
+ANSWER:
+Le guide utilisateur est accessible depuis la photo de profil puis Mode opératoire.
+TYPE: faq
+ID: faq_where_profile_info
+TITLE: Où consulter mes informations
+
+TRIGGERS:
+- ou voir mes informations
+- consulter mon profil
+- voir elements paie profil
+
+PATH:
+Icône photo profil (top right) > Informations
+
+ANSWER:
+Vos informations personnelles et éléments de paie sont consultables depuis la photo de profil puis Informations.

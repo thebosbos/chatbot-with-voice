@@ -1,0 +1,323 @@
+TYPE: navigation
+ID: publications_open
+TITLE: Ouvrir Publications
+
+TRIGGERS:
+- publications
+- communication
+- actualites entreprise
+- news everience
+- page publication
+
+PATH:
+Collaboration (menu top) > Publications
+
+ANSWER:
+Le bouton Publications ouvre la page Communications & Publications contenant les annonces, règlements, opportunités et informations internes.
+TYPE: page
+ID: publications_main_page
+TITLE: Communications & Publications
+
+TRIGGERS:
+- page publications
+- communications publications
+- rubrique publications
+
+PATH:
+Collaboration (menu top) > Publications
+
+ANSWER:
+Cette page centralise les communications internes de l’entreprise sous forme de catégories avec affichage en cartes visuelles.
+TYPE: concept
+ID: publications_tabs
+TITLE: Catégories Publications
+
+TRIGGERS:
+- categories publications
+- onglets publications
+- menu publication
+
+PATH:
+Collaboration (menu top) > Publications
+
+VALUES:
+- Réglementaires
+- Come & Coms
+- Nos règles de vie
+- Opportunités Internes
+- Nos conventions
+- Développement et formations
+
+ANSWER:
+La rubrique Publications contient plusieurs catégories accessibles depuis les onglets supérieurs.
+TYPE: action
+ID: publications_search
+TITLE: Rechercher une publication
+
+TRIGGERS:
+- chercher publication
+- rechercher actualite
+- barre recherche publication
+
+PATH:
+Collaboration (menu top) > Publications > Barre de recherche
+
+ANSWER:
+La barre de recherche permet de filtrer les publications selon un mot-clé ou un titre.
+TYPE: navigation
+ID: publications_reglementaires
+TITLE: Onglet Réglementaires
+
+TRIGGERS:
+- reglementaire
+- reglement societe
+- regles entreprise
+- politique interne
+
+PATH:
+Collaboration (menu top) > Publications > Réglementaires
+
+ANSWER:
+Cet onglet affiche les règlements internes de la société Everience, procédures officielles et informations réglementaires.
+TYPE: example
+ID: publications_reglementaires_examples
+TITLE: Exemples Réglementaires
+
+TRIGGERS:
+- exemples reglementaires
+- contenu reglementaire
+
+PATH:
+Collaboration (menu top) > Publications > Réglementaires
+
+VALUES:
+- Règlement intérieur
+- Jours fériés
+- Absences maladie
+- Connexion téléphonique
+- Interdiction de fumer
+
+ANSWER:
+Les publications réglementaires peuvent concerner les règles internes, congés, santé, sécurité ou fonctionnement administratif.
+TYPE: navigation
+ID: publications_comms
+TITLE: Onglet Come & Coms
+
+TRIGGERS:
+- com and coms
+- communication evenement
+- actualites entreprise
+- evenements societe
+
+PATH:
+Collaboration (menu top) > Publications > Come & Coms
+
+ANSWER:
+Cet onglet affiche les événements, campagnes internes, annonces et communications générales de l’entreprise.
+TYPE: example
+ID: publications_comms_examples
+TITLE: Exemples Come & Coms
+
+TRIGGERS:
+- exemples evenement publication
+- exemples communications
+
+PATH:
+Collaboration (menu top) > Publications > Come & Coms
+
+VALUES:
+- Workshop interne
+- Campagne de dépistage
+- Sensibilisation santé
+- Migration offre mobile
+- Événement interne
+
+ANSWER:
+Les contenus peuvent changer selon l’actualité interne de l’entreprise.
+TYPE: navigation
+ID: publications_rules_life
+TITLE: Onglet Nos règles de vie
+
+TRIGGERS:
+- regles de vie
+- discipline entreprise
+- comportement interne
+
+PATH:
+Collaboration (menu top) > Publications > Nos règles de vie
+
+ANSWER:
+Cet onglet présente les règles de discipline, bonnes pratiques et comportements attendus au sein de l’entreprise.
+TYPE: example
+ID: publications_rules_examples
+TITLE: Exemples Règles de vie
+
+TRIGGERS:
+- exemples regles de vie
+- contenu discipline
+
+PATH:
+Collaboration (menu top) > Publications > Nos règles de vie
+
+VALUES:
+- Respect des espaces communs
+- Discipline interne
+- Badgeage correct
+- Propreté salle de détente
+- Respect des consignes
+
+ANSWER:
+Les règles de vie visent à maintenir un environnement professionnel organisé et respectueux.
+TYPE: navigation
+ID: publications_opportunities
+TITLE: Onglet Opportunités Internes
+
+TRIGGERS:
+- opportunites internes
+- postes internes
+- recrutement interne
+- mobilite interne
+
+PATH:
+Collaboration (menu top) > Publications > Opportunités Internes
+
+ANSWER:
+Cet onglet affiche les opportunités professionnelles internes disponibles au sein de l’entreprise.
+TYPE: example
+ID: publications_opportunities_examples
+TITLE: Exemples Opportunités Internes
+
+TRIGGERS:
+- exemples postes internes
+- jobs internes
+
+PATH:
+Collaboration (menu top) > Publications > Opportunités Internes
+
+VALUES:
+- Quality Officer
+- Service Desk Analyst
+- Assistant Administratif
+- Quality Analyst
+- Intégrateur Packageur
+
+ANSWER:
+Les postes affichés peuvent évoluer selon les besoins internes.
+TYPE: navigation
+ID: publications_conventions
+TITLE: Onglet Nos conventions
+
+TRIGGERS:
+- conventions
+- avantages entreprise
+- partenariats entreprise
+
+PATH:
+Collaboration (menu top) > Publications > Nos conventions
+
+ANSWER:
+Cet onglet regroupe les conventions, partenariats et avantages négociés pour les collaborateurs.
+TYPE: example
+ID: publications_conventions_examples
+TITLE: Exemples Conventions
+
+TRIGGERS:
+- exemples conventions
+- avantages collaborateurs
+
+PATH:
+Collaboration (menu top) > Publications > Nos conventions
+
+VALUES:
+- Assurance habitation
+- Bien-être maternité
+- Réseau santé
+- Offres partenaires
+
+ANSWER:
+Les conventions proposées peuvent varier dans le temps.
+TYPE: navigation
+ID: publications_training
+TITLE: Onglet Développement et formations
+
+TRIGGERS:
+- formation
+- developpement formation
+- cours internes
+- apprentissage
+
+PATH:
+Collaboration (menu top) > Publications > Développement et formations
+
+ANSWER:
+Cet onglet regroupe les actions de développement professionnel et les formations disponibles.
+TYPE: rule
+ID: publications_training_empty
+TITLE: Aucune donnée disponible en formation
+
+TRIGGERS:
+- aucune formation
+- pas de formation disponible
+- vide formation
+
+PATH:
+Collaboration (menu top) > Publications > Développement et formations
+
+ANSWER:
+Si aucune donnée disponible s’affiche, aucune publication de formation n’est actuellement publiée.
+TYPE: faq
+ID: faq_where_company_rules
+TITLE: Où trouver les règles de l’entreprise
+
+TRIGGERS:
+- ou trouver reglement
+- regles entreprise ou
+- politique interne ou
+
+PATH:
+Collaboration (menu top) > Publications > Réglementaires
+
+ANSWER:
+Les règlements internes sont disponibles dans Publications puis Réglementaires.
+TYPE: faq
+ID: faq_internal_jobs
+TITLE: Où voir les postes internes
+
+TRIGGERS:
+- postes internes ou
+- recrutement interne ou
+- opportunite travail interne
+
+PATH:
+Collaboration (menu top) > Publications > Opportunités Internes
+
+ANSWER:
+Les opportunités professionnelles internes sont visibles dans Publications puis Opportunités Internes.
+TYPE: faq
+ID: faq_company_events
+TITLE: Où consulter les événements internes
+
+TRIGGERS:
+- evenement entreprise
+- actualite interne
+- workshop interne
+
+PATH:
+Collaboration (menu top) > Publications > Come & Coms
+
+ANSWER:
+Les événements et annonces internes sont disponibles dans Publications puis Come & Coms.
+TYPE: faq
+ID: faq_employee_benefits
+TITLE: Où consulter les avantages collaborateurs
+
+TRIGGERS:
+- avantages collaborateurs
+- convention entreprise
+- partenariat employe
+
+PATH:
+Collaboration (menu top) > Publications > Nos conventions
+
+ANSWER:
+Les conventions et avantages sont disponibles dans Publications puis Nos conventions.

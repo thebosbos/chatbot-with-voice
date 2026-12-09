@@ -1,0 +1,33 @@
+TYPE: navigation
+ID: test_demande_conge
+TITLE: Faire une demande de congé
+PROFILES: COLLABORATEUR, EMPLOYE, ALL
+
+TRIGGERS:
+- comment passer un congé
+- comment demander un congé
+- je veux passer un congé
+- je veux poser un congé
+- poser congé
+- poser un conge
+- demande congé
+- demande conge
+- demander absence
+- faire une demande d'absence
+- où demander une absence
+- ou demander une absence
+- je veux demander un congé
+- je veux demander une absence
+- demander un congé du
+- demander une absence du
+- congé du
+- absence du
+
+PATH:
+Hub Collaboration > Production > Demande d'absence
+
+ACTION:
+Collaborateur/Me_AbsenceRequest
+
+ANSWER:
+Pour passer un congé, ouvrez la rubrique Demande d'absence. Ensuite, choisissez le type de demande, renseignez la date début, la date fin, le shift et ajoutez un commentaire si nécessaire. Enfin, cliquez sur Enregistrer pour envoyer votre demande.

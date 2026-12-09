@@ -1,0 +1,46 @@
+import logging
+import os
+KB_FOLDER = 'documents/kb'
+PDF_FOLDER = 'documents/pdf'
+MODEL_PATH = 'models/SCMToolsLLM.gguf'
+BASE_FOLDER = 'base'
+TERMINAL_BASE_FOLDER = os.path.join(BASE_FOLDER, 'terminal')
+API_BASE_FOLDER = os.path.join(BASE_FOLDER, 'api')
+QDRANT_LOCAL_PATH = os.path.join(TERMINAL_BASE_FOLDER, 'BaseVectorielleSCMTools_terminal')
+TERMINAL_SIGNATURE_FILE = os.path.join(TERMINAL_BASE_FOLDER, 'IndexChatbotSCMTools_terminal.json')
+QDRANT_LOCAL_PATH_A = os.path.join(API_BASE_FOLDER, 'BaseVectorielleSCMTools_api_A')
+QDRANT_LOCAL_PATH_B = os.path.join(API_BASE_FOLDER, 'BaseVectorielleSCMTools_api_B')
+ACTIVE_INDEX_FILE = os.path.join(API_BASE_FOLDER, 'ActiveIndexChatbotSCMTools_api.json')
+API_SIGNATURE_FILE_A = os.path.join(API_BASE_FOLDER, 'IndexChatbotSCMTools_api_A.json')
+API_SIGNATURE_FILE_B = os.path.join(API_BASE_FOLDER, 'IndexChatbotSCMTools_api_B.json')
+COLLECTION_NAME = 'chatbotSCMtools'
+EMBED_MODEL_NAME = 'sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2'
+RERANK_MODEL_NAME = 'cross-encoder/mmarco-mMiniLMv2-L12-H384-v1'
+TOP_K_VECTOR = 30
+TOP_K_FINAL = 8
+MIN_SEMANTIC_SCORE = 0.25
+MAX_CONTEXT_CHARS = 4200
+CHUNK_SIZE = 700
+CHUNK_OVERLAP = 100
+MEMORY_SIZE = 5
+DEBUG = False
+USE_KB = True
+USE_PDF_TEXT = True
+USE_PDF_OCR = True
+SYSTEM_FALLBACK = 'Je ne sais pas, veuillez contacter votre manager.'
+SOURCE_BOOSTS = {'kb': 0.35, 'pdf_text': 0.03, 'pdf_ocr': 0.02}
+SOURCE_PRIORITY = {'kb': 1, 'pdf_text': 2, 'pdf_ocr': 3}
+OCR_LANG = 'fra+eng'
+OCR_RENDER_DPI = 220
+OCR_MIN_TEXT_LEN = 15
+OCR_PAGE_TRIGGER_NATIVE_TEXT_LEN = 80
+TESSERACT_CMD = os.getenv('TESSERACT_CMD', 'C:\\Program Files\\Tesseract-OCR\\tesseract.exe')
+logging.getLogger('ppocr').setLevel(logging.ERROR)
+LOGS_FOLDER = 'logs'
+CHAT_LOG_FILE = os.path.join(LOGS_FOLDER, 'chat_logs.jsonl')
+ERROR_LOG_FILE = os.path.join(LOGS_FOLDER, 'error_logs.jsonl')
+METRICS_FILE = os.path.join(LOGS_FOLDER, 'metrics.json')
+SESSIONS_FILE = os.path.join(LOGS_FOLDER, 'sessions.json')
+ADMIN_KEY = os.getenv('SCMTOOLS_ADMIN_KEY', 'SCMTOOLSADMINBOT')
+STREAM_CHUNK_WORDS = 4
+STREAM_DELAY_SECONDS = 0.02

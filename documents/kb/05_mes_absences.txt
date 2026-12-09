@@ -1,0 +1,433 @@
+TYPE: navigation
+ID: absences_open
+TITLE: Ouvrir Mes Absences
+
+TRIGGERS:
+- mes absences
+- ouvrir absences
+- module absences
+- voir mes conges
+- apercu absences
+
+ACTION: 
+Collaborateur/MesAbsences
+
+PATH:
+Collaboration (menu top) > Mes absences
+
+ANSWER:
+Le bouton Mes absences ouvre la page Aperçu de mes absences pour consulter, suivre et gérer les demandes d'absence.
+TYPE: page
+ID: absences_page
+TITLE: Aperçu de mes absences
+
+TRIGGERS:
+- apercu de mes absences
+- page absences
+- module absences scmtools
+
+PATH:
+Collaboration (menu top) > Mes absences
+
+ANSWER:
+Cette page regroupe les demandes en cours, l’historique, l’aperçu des soldes et l’aperçu des totaux.
+TYPE: navigation
+ID: absences_tabs
+TITLE: Onglets de la rubrique Mes Absences
+
+TRIGGERS:
+- onglets absences
+- menu absences
+- rubriques absences
+
+PATH:
+Collaboration (menu top) > Mes absences
+
+VALUES:
+- Demandes en cours
+- Historique de mes demandes
+- Aperçu des soldes
+- Aperçu des totaux
+
+ANSWER:
+La rubrique Mes absences contient quatre vues principales de consultation et de suivi.
+TYPE: navigation
+ID: absences_pending_tab
+TITLE: Onglet Demandes en cours
+
+TRIGGERS:
+- demandes en cours
+- absences en cours
+- demandes actuelles
+
+PATH:
+Collaboration (menu top) > Mes absences > Demandes en cours
+
+ANSWER:
+Cet onglet affiche les demandes d'absence en cours de traitement ou encore modifiables selon leur état.
+TYPE: concept
+ID: absences_pending_columns
+TITLE: Colonnes de Demandes en cours
+
+TRIGGERS:
+- colonnes demandes en cours
+- que montre demandes en cours
+- infos demande absence
+
+PATH:
+Collaboration (menu top) > Mes absences > Demandes en cours
+
+VALUES:
+- Date début
+- Date fin
+- Nombre de jours
+- Type
+- État
+- Shift
+- Commentaire
+- Supprimer
+
+ANSWER:
+Les demandes en cours sont affichées sous forme de liste avec les principales informations de suivi.
+TYPE: rule
+ID: absences_delete_only_saisie
+TITLE: Suppression possible au statut Saisie
+
+TRIGGERS:
+- supprimer demande saisie
+- annuler demande saisie
+- effacer absence saisie
+
+PATH:
+Collaboration (menu top) > Mes absences > Demandes en cours > Ligne demande > Supprimer
+
+ANSWER:
+Une demande peut être supprimée lorsqu’elle est encore au statut Saisie.
+TYPE: action
+ID: absences_delete_confirmation
+TITLE: Confirmation de suppression d'une demande
+
+TRIGGERS:
+- popup suppression absence
+- confirmation supprimer demande
+- confirmer annulation conge
+
+PATH:
+Collaboration (menu top) > Mes absences > Demandes en cours > Ligne demande > Supprimer
+
+ANSWER:
+La suppression d’une demande ouvre une fenêtre de confirmation.
+TYPE: action
+ID: absences_pass_request_button
+TITLE: Bouton Passer une demande
+
+TRIGGERS:
+- passer une demande absences
+- bouton passer une demande
+- nouvelle demande depuis absences
+
+PATH:
+Collaboration (menu top) > Mes absences > Demandes en cours > Passer une demande
+
+ANSWER:
+Le bouton Passer une demande redirige vers le calendrier de Mon Planning pour créer une nouvelle demande.
+TYPE: workflow
+ID: absences_request_via_planning
+TITLE: Créer une demande depuis Mes Absences
+
+TRIGGERS:
+- faire demande depuis mes absences
+- comment poser conge depuis mes absences
+- nouvelle absence depuis mes absences
+
+PATH:
+Collaboration (menu top) > Mes absences > Demandes en cours > Passer une demande > Collaboration (menu top) > Mon Planning > Calendrier > Jour souhaité > Passer une demande
+
+ANSWER:
+Depuis Mes absences, le bouton Passer une demande redirige vers le calendrier de Mon Planning, où il faut cliquer sur une ou plusieurs journées pour ouvrir la fenêtre Passer une demande.
+TYPE: navigation
+ID: absences_history_tab
+TITLE: Onglet Historique de mes demandes
+
+TRIGGERS:
+- historique de mes demandes
+- historique absences
+- anciennes demandes
+- historique conges
+
+PATH:
+Collaboration (menu top) > Mes absences > Historique de mes demandes
+
+ANSWER:
+Cet onglet permet de consulter l’historique des demandes d’absence sur une période choisie.
+TYPE: action
+ID: absences_history_date_filter
+TITLE: Filtrer l'historique par période
+
+TRIGGERS:
+- filtre historique absences
+- date debut date fin historique
+- afficher historique periode
+
+PATH:
+Collaboration (menu top) > Mes absences > Historique de mes demandes > Date début / Date fin > Afficher
+
+ANSWER:
+Il est possible de choisir une date début et une date fin puis de cliquer sur Afficher pour filtrer l’historique.
+TYPE: concept
+ID: absences_history_columns
+TITLE: Colonnes de l'historique des demandes
+
+TRIGGERS:
+- colonnes historique absences
+- que montre historique des demandes
+- infos anciennes demandes
+
+PATH:
+Collaboration (menu top) > Mes absences > Historique de mes demandes
+
+VALUES:
+- Paie
+- Date début
+- Date fin
+- Nombre
+- Type
+- État
+- Shift
+- Commentaires
+- Date de création / enregistrement
+
+ANSWER:
+L’historique des demandes affiche les informations détaillées des absences enregistrées.
+TYPE: action
+ID: absences_history_filters
+TITLE: Tri et filtres automatiques de l'historique
+
+TRIGGERS:
+- trier historique absences
+- filtrer historique conges
+- recherche dans historique absences
+
+PATH:
+Collaboration (menu top) > Mes absences > Historique de mes demandes > Tableau historique
+
+ANSWER:
+Le tableau permet de filtrer ou trier les demandes par dates, nombre de jours, type, état, shift et commentaire.
+TYPE: concept
+ID: absences_states_visible
+TITLE: États visibles des demandes d'absence
+
+TRIGGERS:
+- liste etats absence
+- etats conges
+- statut demande absence
+
+PATH:
+Collaboration (menu top) > Mes absences > Historique de mes demandes > Filtre État
+
+VALUES:
+- Saisie
+- Validation Manager
+- Refus Manager
+- Validation superviseur
+- Refus superviseur
+- Validation Admin
+- Refus Admin
+
+ANSWER:
+Le filtre État permet de consulter les demandes selon leur statut de validation ou de refus.
+TYPE: navigation
+ID: absences_balances_tab
+TITLE: Onglet Aperçu des soldes
+
+TRIGGERS:
+- apercu des soldes
+- voir solde conge
+- soldes absences
+
+PATH:
+Collaboration (menu top) > Mes absences > Aperçu des soldes
+
+ANSWER:
+Cet onglet permet de consulter le solde des congés payés par période de paie.
+TYPE: action
+ID: absences_balances_type_filter
+TITLE: Filtrer les soldes par type d'absence
+
+TRIGGERS:
+- filtre solde conge
+- absence dans apercu des soldes
+- choisir type solde
+
+PATH:
+Collaboration (menu top) > Mes absences > Aperçu des soldes > Absence > Afficher
+
+ANSWER:
+Il est possible de sélectionner un type d’absence puis de cliquer sur Afficher pour consulter les soldes correspondants.
+TYPE: concept
+ID: absences_balances_columns
+TITLE: Colonnes de l'aperçu des soldes
+
+TRIGGERS:
+- colonnes apercu des soldes
+- que montre solde conge
+- infos soldes absences
+
+PATH:
+Collaboration (menu top) > Mes absences > Aperçu des soldes
+
+VALUES:
+- Paie
+- Droit congé
+- Total pris dans la paie
+- Solde
+
+ANSWER:
+L’aperçu des soldes présente les droits de congé, le total déjà pris et le solde restant.
+TYPE: concept
+ID: absences_balances_chart
+TITLE: Diagramme des soldes de congé
+
+TRIGGERS:
+- diagramme solde conge
+- graphique soldes
+- courbe conges
+
+PATH:
+Collaboration (menu top) > Mes absences > Aperçu des soldes
+
+ANSWER:
+La page affiche aussi un diagramme des soldes par mois pour visualiser l’évolution des droits, du pris et du restant.
+TYPE: faq
+ID: faq_where_leave_balance
+TITLE: Où voir mon solde de congé
+
+TRIGGERS:
+- ou voir mon solde conge
+- combien de conges me reste
+- voir solde absence
+
+PATH:
+Collaboration (menu top) > Mes absences > Aperçu des soldes
+
+ANSWER:
+Pour consulter votre solde de congé, ouvrez Mes absences puis Aperçu des soldes.
+TYPE: navigation
+ID: absences_totals_tab
+TITLE: Onglet Aperçu des totaux
+
+TRIGGERS:
+- apercu des totaux
+- total absences
+- statistiques absences
+
+PATH:
+Collaboration (menu top) > Mes absences > Aperçu des totaux
+
+ANSWER:
+Cet onglet affiche un récapitulatif des demandes d’absence regroupées par mois, type et état.
+TYPE: action
+ID: absences_totals_date_filter
+TITLE: Filtrer l'aperçu des totaux par période
+
+TRIGGERS:
+- filtre apercu des totaux
+- date debut date fin totaux
+- afficher total absences
+
+PATH:
+Collaboration (menu top) > Mes absences > Aperçu des totaux > Date début / Date fin > Afficher
+
+ANSWER:
+Il est possible de choisir une période puis de cliquer sur Afficher pour obtenir le total des absences sur cette plage.
+TYPE: concept
+ID: absences_totals_columns
+TITLE: Colonnes de l'aperçu des totaux
+
+TRIGGERS:
+- colonnes apercu des totaux
+- que montre total absences
+- infos total conges
+
+PATH:
+Collaboration (menu top) > Mes absences > Aperçu des totaux
+
+VALUES:
+- Mois
+- Total
+- Type
+- État
+- Commentaires
+
+ANSWER:
+L’aperçu des totaux présente les absences regroupées avec leur volume, type et état.
+TYPE: action
+ID: absences_totals_filters
+TITLE: Tri et filtres de l'aperçu des totaux
+
+TRIGGERS:
+- filtrer apercu totaux
+- trier total absences
+- recherche total conges
+
+PATH:
+Collaboration (menu top) > Mes absences > Aperçu des totaux > Tableau
+
+ANSWER:
+Le tableau des totaux peut être filtré ou trié selon le mois, le total, le type, l’état ou les commentaires.
+TYPE: faq
+ID: faq_where_request_status
+TITLE: Où voir le statut de mes demandes
+
+TRIGGERS:
+- statut de ma demande
+- ou voir etat conge
+- suivi absence
+
+PATH:
+Collaboration (menu top) > Mes absences > Historique de mes demandes
+
+ANSWER:
+Pour consulter le statut de vos demandes, ouvrez Mes absences puis Historique de mes demandes.
+TYPE: faq
+ID: faq_delete_saisie_request
+TITLE: Comment supprimer une demande en Saisie
+
+TRIGGERS:
+- supprimer demande saisie
+- annuler demande absence
+- effacer conge saisi
+
+PATH:
+Collaboration (menu top) > Mes absences > Demandes en cours > Ligne demande > Supprimer
+
+ANSWER:
+Dans Demandes en cours, cliquez sur Supprimer sur la ligne concernée, puis confirmez dans la fenêtre de confirmation.
+TYPE: faq
+ID: faq_new_request_from_absences
+TITLE: Comment faire une nouvelle demande depuis Mes Absences
+
+TRIGGERS:
+- nouvelle demande mes absences
+- passer une demande absences
+- poser conge depuis mes absences
+
+PATH:
+Collaboration (menu top) > Mes absences > Demandes en cours > Passer une demande > Collaboration (menu top) > Mon Planning > Calendrier
+
+ANSWER:
+Depuis Mes absences, cliquez sur Passer une demande. Vous serez redirigé vers le calendrier de Mon Planning, où il faut sélectionner un ou plusieurs jours pour créer la demande.
+TYPE: concept
+ID: absences_multi_day_request_via_planning
+TITLE: Sélection de plusieurs jours pour une demande
+
+TRIGGERS:
+- plusieurs jours absence
+- multi selection conge
+- conge sur plusieurs jours
+
+PATH:
+Collaboration (menu top) > Mes absences > Demandes en cours > Passer une demande > Collaboration (menu top) > Mon Planning > Calendrier > Sélection de plusieurs jours
+
+ANSWER:
+Après redirection vers le calendrier, il est possible de sélectionner plusieurs jours pour créer une demande couvrant plusieurs dates.

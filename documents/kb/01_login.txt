@@ -1,0 +1,55 @@
+TYPE: page
+ID: login_page
+TITLE: Page de connexion SCMTools
+
+TRIGGERS:
+- page login
+- page connexion
+- écran connexion
+
+PATH:
+Login
+
+ANSWER:
+La page de connexion permet d’accéder à SCMTools avec identifiants.
+
+TYPE: field
+ID: login_field_username
+TITLE: Champ Login
+
+TRIGGERS:
+- champ login
+- username
+- identifiant
+
+PATH:
+Login > Champ Login
+
+ANSWER:
+Champ utilisé pour saisir le login collaborateur.
+TYPE: field
+ID: login_field_password
+TITLE: Champ Mot de passe
+
+TRIGGERS:
+- champ mot de passe
+- password
+
+PATH:
+Login > Champ Mot de passe
+
+ANSWER:
+Champ utilisé pour saisir le mot de passe.
+TYPE: action
+ID: login_button_connect
+TITLE: Bouton Connexion
+
+TRIGGERS:
+- bouton connexion
+- se connecter
+
+PATH:
+Login > Connexion
+
+ANSWER:
+Valide les identifiants et ouvre la plateforme.

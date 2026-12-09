@@ -1,0 +1,269 @@
+TYPE: navigation
+ID: absence_request_open
+TITLE: Ouvrir Demande d'absence
+
+TRIGGERS:
+- demande absence
+- demander absence
+- poser conge
+- faire demande conge
+- declaration absence
+
+ACTION: 
+Collaborateur/Me_AbsenceRequest
+
+PATH:
+Collaboration (menu top) > Demande d'absence
+
+ANSWER:
+Le bouton Demande d'absence ouvre la page Demande & Déclaration d'absence pour créer une nouvelle demande.
+TYPE: page
+ID: absence_request_page
+TITLE: Demande & Déclaration d'absence
+
+TRIGGERS:
+- page demande absence
+- declaration absence
+- formulaire absence
+
+ACTION:
+Collaborateur/Me_AbsenceRequest
+
+PATH:
+Collaboration (menu top) > Demande d'absence
+
+ANSWER:
+Cette page permet de saisir et envoyer une nouvelle demande d'absence ou demande assimilée.
+TYPE: concept
+ID: absence_request_fields
+TITLE: Champs du formulaire Demande d'absence
+
+TRIGGERS:
+- champs demande absence
+- formulaire conge
+- que contient demande absence
+
+PATH:
+Collaboration (menu top) > Demande d'absence
+
+VALUES:
+- Type
+- Date début
+- Date fin
+- Nombre (Jours)
+- Shift
+- Commentaires
+
+ANSWER:
+Le formulaire contient les champs nécessaires à la création d'une demande.
+TYPE: concept
+ID: absence_request_types
+TITLE: Types disponibles de demande
+
+TRIGGERS:
+- type absence
+- liste conges
+- types demande conge
+- type teletravail
+
+PATH:
+Collaboration (menu top) > Demande d'absence > Type
+
+VALUES:
+- Congé Payé
+- Télétravail
+- Congé exceptionnel
+- Congé sans solde
+- Déplacement
+- Formation
+- Jour férié
+- Repos compensateur
+
+ANSWER:
+Le champ Type permet de sélectionner la nature de la demande.
+TYPE: concept
+ID: absence_request_dates
+TITLE: Dates de la demande
+
+TRIGGERS:
+- date debut conge
+- date fin conge
+- periode absence
+
+PATH:
+Collaboration (menu top) > Demande d'absence > Date début / Date fin
+
+ANSWER:
+Les champs Date début et Date fin définissent la période concernée par la demande.
+TYPE: concept
+ID: absence_request_days_count
+TITLE: Nombre de jours
+
+TRIGGERS:
+- nombre jours conge
+- duree absence
+- combien jours
+
+PATH:
+Collaboration (menu top) > Demande d'absence > Nombre (Jours)
+
+ANSWER:
+Le champ Nombre (Jours) indique la durée totale de la demande.
+TYPE: concept
+ID: absence_request_shift_values
+TITLE: Valeurs du champ Shift
+
+TRIGGERS:
+- shift conge
+- demi journee conge
+- options shift absence
+
+PATH:
+Collaboration (menu top) > Demande d'absence > Shift
+
+VALUES:
+- Journée Entière
+- Début shift
+- Fin shift
+
+ANSWER:
+Le champ Shift permet de choisir une journée complète, la matinée ou l’après-midi.
+TYPE: glossary
+ID: absence_shift_full_day
+TITLE: Journée Entière
+
+TRIGGERS:
+- journee entiere absence
+- conge journee complete
+
+PATH:
+Collaboration (menu top) > Demande d'absence > Shift > Journée Entière
+
+ANSWER:
+La demande couvre toute la journée.
+TYPE: glossary
+ID: absence_shift_start
+TITLE: Début shift
+
+TRIGGERS:
+- debut shift conge
+- matin absence
+- demi journee matin
+
+PATH:
+Collaboration (menu top) > Demande d'absence > Shift > Début shift
+
+ANSWER:
+La demande couvre la première partie de la journée, généralement le matin.
+TYPE: glossary
+ID: absence_shift_end
+TITLE: Fin shift
+
+TRIGGERS:
+- fin shift conge
+- apres midi absence
+- demi journee apres midi
+
+PATH:
+Collaboration (menu top) > Demande d'absence > Shift > Fin shift
+
+ANSWER:
+La demande couvre la seconde partie de la journée, généralement l’après-midi.
+TYPE: concept
+ID: absence_request_comment
+TITLE: Commentaires de la demande
+
+TRIGGERS:
+- commentaire conge
+- motif absence
+- note demande
+
+PATH:
+Collaboration (menu top) > Demande d'absence > Commentaires
+
+ANSWER:
+Le champ Commentaires permet d’ajouter des précisions liées à la demande.
+TYPE: action
+ID: absence_request_save
+TITLE: Enregistrer la demande
+
+TRIGGERS:
+- enregistrer demande absence
+- valider conge
+- envoyer demande
+
+PATH:
+Collaboration (menu top) > Demande d'absence > Enregistrer
+
+ANSWER:
+Le bouton Enregistrer soumet la demande pour traitement et validation.
+TYPE: action
+ID: absence_request_cancel
+TITLE: Annuler la saisie
+
+TRIGGERS:
+- annuler demande absence
+- fermer formulaire conge
+- supprimer saisie
+
+PATH:
+Collaboration (menu top) > Demande d'absence > Annuler
+
+ANSWER:
+Le bouton Annuler ferme ou réinitialise la saisie en cours sans envoi.
+TYPE: faq
+ID: faq_how_request_paid_leave
+TITLE: Comment demander un congé payé
+
+TRIGGERS:
+- demander conge paye
+- poser conge paye
+- faire conge annuel
+
+PATH:
+Collaboration (menu top) > Demande d'absence
+
+ANSWER:
+Ouvrez Demande d'absence, choisissez Congé Payé, renseignez les dates puis cliquez sur Enregistrer.
+TYPE: faq
+ID: faq_how_request_remote_work
+TITLE: Comment demander du télétravail
+
+TRIGGERS:
+- demander teletravail
+- poser teletravail
+- request remote work
+
+PATH:
+Collaboration (menu top) > Demande d'absence
+
+ANSWER:
+Ouvrez Demande d'absence, choisissez Télétravail, complétez les informations puis enregistrez.
+TYPE: faq
+ID: faq_half_day_leave
+TITLE: Comment demander une demi-journée
+
+TRIGGERS:
+- demi journee conge
+- conge matin
+- conge apres midi
+
+PATH:
+Collaboration (menu top) > Demande d'absence > Shift
+
+ANSWER:
+Choisissez Début shift pour le matin ou Fin shift pour l’après-midi.
+TYPE: faq
+ID: faq_where_request_leave
+TITLE: Où faire une demande d'absence
+
+TRIGGERS:
+- ou demander absence
+- ou poser conge
+- page conge
+
+PATH:
+Collaboration (menu top) > Demande d'absence
+
+ANSWER:
+Les demandes se font depuis la page Demande d'absence du Hub Collaboration.

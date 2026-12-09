@@ -1,0 +1,169 @@
+TYPE: navigation
+ID: bottom_users_directory_access
+TITLE: Ouvrir l'annuaire des collaborateurs
+
+TRIGGERS:
+- bouton users bas gauche
+- icone utilisateurs bas gauche
+- voir employés entreprise
+- liste collaborateurs
+- annuaire everience
+- voir workers
+
+PATH:
+Bas gauche > Icône Utilisateurs
+
+ANSWER:
+L’icône Utilisateurs ouvre l’annuaire des collaborateurs de l’entreprise avec leurs informations professionnelles visibles.
+TYPE: page
+ID: collaborators_directory_page
+TITLE: Page Annuaire Collaborateurs
+
+TRIGGERS:
+- page collaborateurs
+- annuaire collaborateurs
+- liste employés
+- workers company
+- directory users
+
+PATH:
+Bas gauche > Icône Utilisateurs
+
+ANSWER:
+La page affiche les collaborateurs sous forme de cartes avec recherche et informations de contact.
+TYPE: field
+ID: collaborators_search_bar
+TITLE: Barre de recherche collaborateurs
+
+TRIGGERS:
+- chercher collaborateur
+- rechercher employé
+- search workers
+- barre chercher
+
+PATH:
+Annuaire > Barre de recherche
+
+ANSWER:
+La barre de recherche permet de filtrer rapidement les collaborateurs par nom ou information associée.
+TYPE: concept
+ID: collaborator_card_structure
+TITLE: Informations visibles sur chaque collaborateur
+
+TRIGGERS:
+- que contient carte collaborateur
+- infos employé visible
+- details worker
+
+PATH:
+Annuaire > Carte collaborateur
+
+VALUES:
+- Photo
+- Nom complet
+- Jour et mois anniversaire
+- Fonction / spécialité
+- Département / affectation
+- Numéro téléphone
+- Email professionnel
+
+ANSWER:
+Chaque collaborateur est présenté sur une carte contenant ses principales informations professionnelles.
+TYPE: concept
+ID: collaborator_birthdate_partial
+TITLE: Date anniversaire visible
+
+TRIGGERS:
+- date naissance collaborateur
+- anniversaire employé
+- birthday workers
+
+PATH:
+Annuaire > Carte collaborateur
+
+ANSWER:
+L’annuaire affiche le jour et le mois d’anniversaire du collaborateur.
+TYPE: navigation
+ID: collaborator_phone_access
+TITLE: Voir numéro de téléphone collaborateur
+
+TRIGGERS:
+- téléphone collègue
+- numéro employé
+- appeler collaborateur
+
+PATH:
+Annuaire > Carte collaborateur > Icône Téléphone
+
+ANSWER:
+L’icône téléphone permet d’accéder au numéro professionnel du collaborateur si disponible.
+TYPE: navigation
+ID: collaborator_email_access
+TITLE: Voir email collaborateur
+
+TRIGGERS:
+- email collègue
+- mail employé
+- contacter collaborateur
+
+PATH:
+Annuaire > Carte collaborateur > Icône Email
+
+ANSWER:
+L’icône email permet d’accéder à l’adresse email professionnelle du collaborateur si disponible.
+TYPE: concept
+ID: collaborator_department_info
+TITLE: Département et affectation
+
+TRIGGERS:
+- department worker
+- service collaborateur
+- affectation employé
+
+PATH:
+Annuaire > Carte collaborateur
+
+ANSWER:
+La carte collaborateur affiche le département, site ou affectation professionnelle.
+TYPE: faq
+ID: faq_find_colleague_contact
+TITLE: Trouver le contact d'un collègue
+
+TRIGGERS:
+- comment trouver collègue
+- contact employé
+- numéro ou mail collègue
+
+PATH:
+Bas gauche > Icône Utilisateurs
+
+ANSWER:
+Ouvrez l’annuaire des collaborateurs puis recherchez la personne pour consulter ses coordonnées disponibles.
+TYPE: faq
+ID: faq_find_birthday_colleague
+TITLE: Voir anniversaire d'un collaborateur
+
+TRIGGERS:
+- anniversaire collègue
+- date naissance employé
+- birthday colleague
+
+PATH:
+Bas gauche > Icône Utilisateurs
+
+ANSWER:
+L’annuaire affiche le jour et le mois d’anniversaire sur la carte du collaborateur.
+TYPE: concept
+ID: collaborators_directory_usage
+TITLE: Utilité de l'annuaire collaborateurs
+
+TRIGGERS:
+- a quoi sert users
+- utilité bouton utilisateurs
+- pourquoi annuaire
+
+PATH:
+Bas gauche > Icône Utilisateurs
+
+ANSWER:
+L’annuaire facilite la recherche de collègues, contacts internes et informations organisationne

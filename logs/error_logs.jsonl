@@ -1,0 +1,2 @@
+{"timestamp": "2026-05-05T15:48:37", "component": "api.auto_rebuild", "message": "Dossier KB introuvable : documents/kb", "details": {}}
+{"timestamp": "2026-05-05T15:49:17", "component": "index_builder", "message": "Aucun fichier .txt trouvé dans : documents/kb", "details": {"stage": "ingestion"}}

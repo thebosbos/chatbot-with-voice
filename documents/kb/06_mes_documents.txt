@@ -1,0 +1,324 @@
+TYPE: navigation
+ID: documents_open
+TITLE: Ouvrir Mes Documents
+
+TRIGGERS:
+- mes documents
+- documents
+- attestations
+- demander document
+- fiche de paie document
+
+PATH:
+Collaboration (menu top) > Mes documents
+
+ANSWER:
+Le bouton Mes documents ouvre la page Demande d'un document ou attestation.
+TYPE: page
+ID: documents_main_page
+TITLE: Demande d'un document ou attestation
+
+TRIGGERS:
+- page mes documents
+- demande document
+- attestation scmtools
+
+PATH:
+Collaboration (menu top) > Mes documents
+
+ANSWER:
+Cette page permet de faire une nouvelle demande, consulter l’historique des demandes et accéder aux fiches de paie disponibles.
+TYPE: navigation
+ID: documents_tabs
+TITLE: Onglets Mes Documents
+
+TRIGGERS:
+- onglets documents
+- menu documents
+- rubriques mes documents
+
+PATH:
+Collaboration (menu top) > Mes documents
+
+VALUES:
+- Passer une nouvelle demande
+- Historique des demandes
+- Mes fiches de paie
+
+ANSWER:
+La rubrique Mes documents contient trois onglets principaux.
+TYPE: navigation
+ID: documents_new_request_tab
+TITLE: Onglet Passer une nouvelle demande
+
+TRIGGERS:
+- passer une nouvelle demande document
+- nouvelle demande document
+- demander attestation
+
+PATH:
+Collaboration (menu top) > Mes documents > Passer une nouvelle demande
+
+ANSWER:
+Cet onglet permet de créer une nouvelle demande de document ou attestation.
+TYPE: concept
+ID: documents_request_fields
+TITLE: Champs de la nouvelle demande
+
+TRIGGERS:
+- champs demande document
+- formulaire document
+- que contient nouvelle demande document
+
+PATH:
+Collaboration (menu top) > Mes documents > Passer une nouvelle demande
+
+VALUES:
+- Type
+- Date
+- Commentaires
+- Retour
+- Enregistrer
+
+ANSWER:
+Le formulaire contient les champs nécessaires pour envoyer une demande documentaire.
+TYPE: concept
+ID: documents_request_types
+TITLE: Types disponibles de documents
+
+TRIGGERS:
+- types documents
+- liste attestations
+- quels documents demander
+
+PATH:
+Collaboration (menu top) > Mes documents > Passer une nouvelle demande > Type
+
+VALUES:
+- Attestation de travail
+- Attestation de titularisation
+- Titre de congé
+- Attestation de salaire annuel
+- Attestation de non bénéficiaire de prêt
+- Fiche de paie
+
+ANSWER:
+Le champ Type permet de choisir le document à demander.
+TYPE: concept
+ID: documents_date_picker
+TITLE: Champ Date avec calendrier
+
+TRIGGERS:
+- changer date document
+- champ date document
+- calendrier document
+
+PATH:
+Collaboration (menu top) > Mes documents > Passer une nouvelle demande > Date
+
+ANSWER:
+Le champ Date est modifiable et ouvre un calendrier pour sélectionner une date.
+TYPE: rule
+ID: documents_comment_required
+TITLE: Commentaire obligatoire
+
+TRIGGERS:
+- commentaire obligatoire document
+- minimum commentaire document
+- impossible enregistrer document
+
+PATH:
+Collaboration (menu top) > Mes documents > Passer une nouvelle demande > Commentaires
+
+ANSWER:
+Le commentaire est obligatoire et doit contenir au minimum 15 caractères pour enregistrer la demande.
+TYPE: action
+ID: documents_save_request
+TITLE: Enregistrer la demande documentaire
+
+TRIGGERS:
+- enregistrer demande document
+- valider attestation
+- envoyer demande document
+
+PATH:
+Collaboration (menu top) > Mes documents > Passer une nouvelle demande > Enregistrer
+
+ANSWER:
+Le bouton Enregistrer soumet la demande de document.
+TYPE: action
+ID: documents_return_button
+TITLE: Bouton Retour
+
+TRIGGERS:
+- retour document
+- bouton retour documents
+- revenir hub collaboration
+
+PATH:
+Collaboration (menu top) > Mes documents > Passer une nouvelle demande > Retour
+
+ANSWER:
+Le bouton Retour renvoie vers le Hub Collaboration.
+TYPE: rule
+ID: documents_processing_note
+TITLE: Délais de traitement des documents
+
+TRIGGERS:
+- delai document
+- quand recevoir attestation
+- traitement document
+
+PATH:
+Collaboration (menu top) > Mes documents > Passer une nouvelle demande
+
+ANSWER:
+Les délais de traitement sont liés aux critères d’éligibilité relatifs au type de document demandé.
+TYPE: action
+ID: documents_operating_guide
+TITLE: Consulter le mode opératoire
+
+TRIGGERS:
+- mode operatoire document
+- guide documents
+- cliquer ici mode operatoire
+
+PATH:
+Collaboration (menu top) > Mes documents > Passer une nouvelle demande > Lien mode opératoire
+
+ANSWER:
+Le lien ouvre une nouvelle page contenant le PDF du mode opératoire.
+TYPE: navigation
+ID: documents_history_tab
+TITLE: Onglet Historique des demandes
+
+TRIGGERS:
+- historique documents
+- historique des demandes document
+- anciennes demandes documents
+
+PATH:
+Collaboration (menu top) > Mes documents > Historique des demandes
+
+ANSWER:
+Cet onglet affiche l’historique des demandes de documents.
+TYPE: concept
+ID: documents_history_columns
+TITLE: Colonnes de l'historique documentaire
+
+TRIGGERS:
+- colonnes historique document
+- que montre historique documents
+- liste demandes documents
+
+PATH:
+Collaboration (menu top) > Mes documents > Historique des demandes
+
+VALUES:
+- Type document
+- État
+- Prêt ou non
+- Téléchargement
+
+ANSWER:
+L’historique indique le type demandé, son état de disponibilité et propose le téléchargement lorsque le document est prêt.
+TYPE: concept
+ID: documents_states
+TITLE: États possibles des demandes documentaires
+
+TRIGGERS:
+- statut document
+- etat attestation
+- document pret ou non
+
+PATH:
+Collaboration (menu top) > Mes documents > Historique des demandes
+
+ANSWER:
+Les demandes peuvent afficher différents états de traitement ou de disponibilité.
+TYPE: navigation
+ID: documents_payslips_tab
+TITLE: Onglet Mes fiches de paie
+
+TRIGGERS:
+- mes fiches de paie
+- bulletins salaire
+- fiches salaire
+
+PATH:
+Collaboration (menu top) > Mes documents > Mes fiches de paie
+
+ANSWER:
+Cet onglet affiche les fiches de paie disponibles au téléchargement.
+TYPE: concept
+ID: documents_payslips_list
+TITLE: Liste des fiches de paie
+
+TRIGGERS:
+- liste fiches de paie
+- telecharger fiche paie
+- voir bulletins salaire
+
+PATH:
+Collaboration (menu top) > Mes documents > Mes fiches de paie
+
+ANSWER:
+Les fiches de paie disponibles sont présentées en liste avec possibilité de téléchargement.
+TYPE: workflow
+ID: documents_missing_payslip
+TITLE: Demander une fiche de paie manquante
+
+TRIGGERS:
+- fiche paie absente
+- je trouve pas ma fiche de paie
+- demander fiche de paie
+
+PATH:
+Collaboration (menu top) > Mes documents > Mes fiches de paie
+Puis:
+Collaboration (menu top) > Mes documents > Passer une nouvelle demande > Type > Fiche de paie
+
+ANSWER:
+Si une fiche de paie n’est pas disponible dans Mes fiches de paie, vous pouvez la demander via Passer une nouvelle demande en choisissant Fiche de paie.
+TYPE: faq
+ID: faq_request_work_certificate
+TITLE: Comment demander une attestation de travail
+
+TRIGGERS:
+- attestation de travail
+- demander certificat travail
+- preuve emploi
+
+PATH:
+Collaboration (menu top) > Mes documents > Passer une nouvelle demande
+
+ANSWER:
+Ouvrez Mes documents, choisissez Attestation de travail, renseignez la date et le commentaire, puis cliquez sur Enregistrer.
+TYPE: faq
+ID: faq_where_download_payslip
+TITLE: Où télécharger mes fiches de paie
+
+TRIGGERS:
+- ou telecharger fiche de paie
+- download payslip
+- mes bulletins salaire
+
+PATH:
+Collaboration (menu top) > Mes documents > Mes fiches de paie
+
+ANSWER:
+Les fiches de paie disponibles se téléchargent depuis l’onglet Mes fiches de paie.
+TYPE: faq
+ID: faq_document_ready
+TITLE: Comment savoir si mon document est prêt
+
+TRIGGERS:
+- document pret
+- ma demande document disponible
+- suivre document
+
+PATH:
+Collaboration (menu top) > Mes documents > Historique des demandes
+
+ANSWER:
+Consultez Historique des demandes pour voir l’état de disponibilité du document et le lien de téléchargement si prêt.

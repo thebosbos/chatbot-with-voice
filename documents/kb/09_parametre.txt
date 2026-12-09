@@ -1,0 +1,189 @@
+TYPE: navigation
+ID: bottom_settings_profile_access
+TITLE: Ouvrir la page Profil et Paie
+
+TRIGGERS:
+- bouton parametre bas gauche
+- roue dentée bas gauche
+- icone parametre
+- ouvrir profil
+- voir mes informations
+- compte utilisateur
+- page profil scmtools
+
+PATH:
+Bas gauche > Icône Paramètre
+
+ANSWER:
+L’icône Paramètre ouvre la page contenant les informations du profil utilisateur et les éléments de paie.
+TYPE: page
+ID: profile_payroll_page
+TITLE: Page Informations Profil et Éléments de Paie
+
+TRIGGERS:
+- page profil
+- informations sur le profil
+- informations paie
+- page compte utilisateur
+
+PATH:
+Bas gauche > Icône Paramètre
+
+ANSWER:
+Cette page regroupe les informations personnelles du collaborateur, l’état du compte et certaines données de paie.
+TYPE: navigation
+ID: profile_section_open
+TITLE: Informations sur le profil
+
+TRIGGERS:
+- informations sur le profil
+- voir profil
+- données personnelles
+- mon profil
+
+PATH:
+Profil > Informations sur le profil
+
+ANSWER:
+Cette section affiche les informations générales du collaborateur.
+TYPE: concept
+ID: profile_general_fields
+TITLE: Champs visibles du profil
+
+TRIGGERS:
+- que contient profil
+- infos profil
+- champs utilisateur
+
+PATH:
+Profil > Informations sur le profil
+
+VALUES:
+- Prénom et nom
+- Trigramme
+- Matricule
+- Login
+- Expiration du compte
+- Contractuel
+- Département / Production
+- Jours OFF
+
+ANSWER:
+La section profil affiche les principales informations administratives du collaborateur.
+TYPE: procedure
+ID: change_password_from_profile
+TITLE: Changer le mot de passe
+
+TRIGGERS:
+- changer mot de passe
+- modifier password
+- mot de passe profil
+
+PATH:
+Profil > Informations sur le profil > Changer le mot de passe
+
+ANSWER:
+Le bouton Changer le mot de passe ouvre une nouvelle page dédiée à la modification du mot de passe.
+TYPE: concept
+ID: account_expiration_meaning
+TITLE: Expiration du compte
+
+TRIGGERS:
+- expiration compte
+- compte expire
+- date expiration login
+
+PATH:
+Profil > Informations sur le profil
+
+ANSWER:
+La date d’expiration correspond à la validité du compte utilisateur.
+TYPE: concept
+ID: off_days_profile
+TITLE: Jours OFF
+
+TRIGGERS:
+- jours off
+- repos utilisateur
+- off profil
+
+PATH:
+Profil > Informations sur le profil
+
+ANSWER:
+Les jours OFF affichés sont consultatifs et en lecture seule.
+TYPE: navigation
+ID: payroll_section_open
+TITLE: Informations sur les éléments de paie
+
+TRIGGERS:
+- éléments de paie
+- infos paie
+- page paie
+- solde congé
+
+PATH:
+Profil > Informations sur les éléments de paie
+
+ANSWER:
+Cette section affiche les soldes enregistrés et les dernières fiches de paie disponibles.
+TYPE: concept
+ID: payroll_visible_data
+TITLE: Données visibles paie
+
+TRIGGERS:
+- que contient paie
+- infos elements de paie
+- données paie
+
+PATH:
+Profil > Informations sur les éléments de paie
+
+VALUES:
+- Derniers soldes enregistrés
+- Nombre de congés payés
+- 3 dernières fiches de paie disponibles
+
+ANSWER:
+La section paie regroupe les dernières informations de congé payé et les fiches de paie récentes.
+TYPE: concept
+ID: paid_leave_counter
+TITLE: Solde congé payé
+
+TRIGGERS:
+- nombre congé payé
+- solde congé payé
+- jours congés restants
+
+PATH:
+Profil > Informations sur les éléments de paie
+
+ANSWER:
+Le solde congé payé est affiché en nombre de jours.
+TYPE: procedure
+ID: payroll_slips_download
+TITLE: Télécharger une fiche de paie
+
+TRIGGERS:
+- télécharger fiche de paie
+- pdf paie
+- bulletin salaire download
+
+PATH:
+Profil > Informations sur les éléments de paie > 3 dernières fiches de paie
+
+ANSWER:
+Les fiches de paie disponibles sont accessibles via des liens de téléchargement.
+TYPE: action
+ID: settings_button_refresh
+TITLE: Recliquer sur le bouton Paramètre
+
+TRIGGERS:
+- recliquer parametre
+- actualiser page profil
+
+PATH:
+Bas gauche > Icône Paramètre
+
+ANSWER:
+Si la page est déjà ouverte, cliquer à nouveau recharge la page.

@@ -1,0 +1,104 @@
+TYPE: PAGE
+ID: home_collaboration_dashboard
+
+TITRE: Page d’accueil Collaboration
+
+DESCRIPTION:
+Page d’accueil principale de l’espace Collaboration. Elle centralise les événements internes de l’entreprise sous forme de calendrier interactif. Accessible via le bouton Home situé en bas à gauche. Cette page sert de tableau de bord collaborateur.
+
+Action: 
+Collaborateur/Home
+
+
+PATH:
+Home bas gauche > Accueil principal
+
+ACCES:
+Disponible pour tous les profils disposant du mode collaborateur (du directeur jusqu’aux collaborateurs standards).
+
+COMPOSANTS PRINCIPAUX:
+
+1. Calendrier des événements
+- Affichage par Mois / Semaine / Jour
+- Navigation temporelle avec flèches gauche / droite
+- Bouton Aujourd’hui pour revenir à la date actuelle
+- Compteur dynamique du nombre d’événements sur la période affichée
+
+2. Filtre des événements (liste en haut)
+Valeurs observées :
+- Anniversaire
+- Election CCE
+- Embauche
+- Passage agent AMI
+- Passage agent COMAR
+- Soirée anniversaire everience Tunis
+- Visite médecin du travail
+- Visite technicien de santé
+
+3. Cartes événements dans le calendrier
+Chaque jour peut contenir un ou plusieurs événements.
+
+EXEMPLES:
+- Anniversaire
+- Embauche
+- Autres événements internes selon filtre sélectionné
+
+INTERACTIONS:
+
+OUVRIR UN ÉVÉNEMENT:
+Cliquer sur un événement du calendrier.
+
+RESULTAT:
+Ouverture d’une popup détaillée.
+
+POPUP ANNIVERSAIRE:
+Affiche généralement :
+- Titre Anniversaire
+- Code ou groupe concerné
+- Liste des personnes concernées
+- Date de l’événement
+- Bouton OK
+
+POPUP EMBAUCHE:
+Affiche généralement :
+- Titre Embauche
+- Liste des nouvelles recrues
+- Informations associées
+- Date
+- Bouton OK
+
+BOUTONS DISPONIBLES:
+
+Aujourd’hui:
+Ramène directement à la date du jour.
+
+Mois / Semaine / Jour:
+Change uniquement la vue calendrier.
+
+Flèches navigation:
+Passage à la période précédente ou suivante.
+
+Bouton bleu éclair:
+Élément visuel lié aux événements (UI).
+
+CAS D’USAGE:
+
+Q: Où voir les anniversaires internes ?
+R: Path : Accueil principal > Home bas gauche > Collaboration > Filtre > Anniversaire
+
+Q: Où voir les nouvelles embauches ?
+R: Path : Accueil principal > Home bas gauche > Collaboration > Filtre > Embauche
+
+Q: Comment revenir à aujourd’hui ?
+R: Cliquer sur le bouton Aujourd’hui.
+
+Q: Comment voir les détails d’un événement ?
+R: Cliquer sur l’événement dans le calendrier.
+
+LIMITES:
+- Les événements changent selon le mois affiché.
+- Le nombre affiché dépend de la période et du type filtré.
+- Certaines catégories peuvent varier selon l’entreprise.
+
+MOTS_CLES:
+accueil, collaboration, home, calendrier, anniversaire, embauche, événement, dashboard, everience
